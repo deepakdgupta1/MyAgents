@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+*.log
+
+# Local reference library of copyrighted books (this repository is public).
+# Kept uncommitted on purpose for local research only. Do not force-add or push this folder.
+docs/books/
+*.pdf
+*.epub
