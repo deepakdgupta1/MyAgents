@@ -7,3 +7,23 @@ node_modules/
 docs/books/
 *.pdf
 *.epub
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python, editor & agent scratch
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+*.swp
+*~
+.claude/
+.mimosa/
+.zcode/
+.orca/
