@@ -27,3 +27,6 @@ __pycache__/
 .mimosa/
 .zcode/
 .orca/
+
+# Raw prompt corpus: contains private data. Keep local only; never commit.
+AI_Agent_My_Prompts_2026_Catalog.md
